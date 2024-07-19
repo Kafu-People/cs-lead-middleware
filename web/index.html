@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>lead-middleware - Ops</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <header>
+    <div class="dot">M</div>
+    <div><h1>lead-middleware</h1><div class="muted">Tally → SalesSmartly automation</div></div>
+    <span class="spacer"></span>
+    <span class="pill">live · mock SalesSmartly</span>
+  </header>
+  <main>
+    <section class="stats">
+      <div class="stat card"><span class="num" id="received">0</span><span class="muted">received</span></div>
+      <div class="stat card"><span class="num ok" id="synced">0</span><span class="muted">synced</span></div>
+      <div class="stat card"><span class="num bad" id="failed">0</span><span class="muted">failed</span></div>
+    </section>
+    <section class="card">
+      <h2>Synced to SalesSmartly</h2>
+      <table>
+        <thead><tr><th>Time</th><th>Name</th><th>Phone</th><th>Tags</th><th>AI first message</th></tr></thead>
+        <tbody id="ok"><tr><td colspan="5" class="muted">Loading...</td></tr></tbody>
+      </table>
+    </section>
+    <section class="card">
+      <h2>Dead-letter (failed leads)</h2>
+      <table>
+        <thead><tr><th>Time</th><th>Name</th><th>Phone</th><th>Error</th></tr></thead>
+        <tbody id="dl"><tr><td colspan="4" class="muted">Loading...</td></tr></tbody>
+      </table>
+    </section>
+  </main>
+  <script src="dashboard.js"></script>
+</body>
+</html>
